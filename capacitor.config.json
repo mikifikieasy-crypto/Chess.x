@@ -1,0 +1,6 @@
+{
+  "appId": "pl.szachy.bot",
+  "appName": "Szachy z botem",
+  "webDir": "www",
+  "android": { "allowMixedContent": false }
+}
